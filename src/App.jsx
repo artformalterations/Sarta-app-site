@@ -692,7 +692,7 @@ const LEGAL = {
       ["h", "Sharing and disclosure"],
       ["p", "We never sell or rent your personal information. We share it only with the service providers who run our sites \u2014 form processing by Formspree, hosting by Vercel, and code storage on GitHub \u2014 who process data on our behalf under their own security practices. We may also disclose information if required by law, or transfer it as part of a merger, acquisition, or sale of the business, in which case this policy will continue to apply."],
       ["h", "Your choices and rights"],
-      ["p", "You can unsubscribe from our emails at any time using the link in the email or by writing to us. You can also ask us what information we hold about you, or ask us to correct or delete it, by emailing mattie@artformalterations.com. We\u2019ll respond promptly, though we may retain some information where the law requires it or we need it to operate. If your state\u2019s privacy law gives you additional rights, we will honor them."],
+      ["p", "You can unsubscribe from our emails at any time using the link in the email or by writing to us. You can also ask us what information we hold about you, or ask us to correct or delete it, by emailing hello@sarta.app. We\u2019ll respond promptly, though we may retain some information where the law requires it or we need it to operate. If your state\u2019s privacy law gives you additional rights, we will honor them."],
       ["h", "Data retention"],
       ["p", "We keep your information only as long as needed for the purposes described above, or as required by law, and then delete or de-identify it."],
       ["h", "Security"],
@@ -704,7 +704,7 @@ const LEGAL = {
       ["h", "Changes to this policy"],
       ["p", "If this policy changes, we\u2019ll post the new version here with an updated date, and we\u2019ll flag significant changes on this page."],
       ["h", "Contact us"],
-      ["p", "Artform Alterations LLC, d/b/a Sarta \u00b7 Chicago, Illinois. Questions or requests? Email mattie@artformalterations.com."],
+      ["p", "Artform Alterations LLC, d/b/a Sarta \u00b7 Chicago, Illinois. Questions or requests? Email hello@sarta.app."],
     ],
   },
   terms: {
@@ -725,7 +725,7 @@ const LEGAL = {
       ["h", "Governing law & changes"],
       ["p", "These terms are governed by the laws of the State of Illinois. We may update these terms from time to time; continued use after changes means you accept the updated terms."],
       ["h", "Contact"],
-      ["p", "Questions about these terms? Email mattie@artformalterations.com."],
+      ["p", "Questions about these terms? Email hello@sarta.app."],
     ],
   },
 };
@@ -746,10 +746,10 @@ const LegalPage = ({ page, onClose }) => {
             <h2 key={i} style={{ fontFamily: F.mono, fontWeight: 400, fontSize: 13, letterSpacing: "0.14em", textTransform: "uppercase", color: C.burgundy, margin: "34px 0 10px" }}>{text}</h2>
           ) : (
             <p key={i} style={{ fontFamily: F.sans, fontSize: 15, fontWeight: 300, lineHeight: 1.85, color: C.grey, margin: "0 0 14px" }}>
-              {text.split("mattie@artformalterations.com").map((part, k, arr) => (
+              {text.split("hello@sarta.app").map((part, k, arr) => (
                 <React.Fragment key={k}>
                   {part}
-                  {k < arr.length - 1 && <a href="mailto:mattie@artformalterations.com" style={{ color: C.burgundy, textDecoration: "underline", textUnderlineOffset: 3 }}>mattie@artformalterations.com</a>}
+                  {k < arr.length - 1 && <a href="mailto:hello@sarta.app" style={{ color: C.burgundy, textDecoration: "underline", textUnderlineOffset: 3 }}>hello@sarta.app</a>}
                 </React.Fragment>
               ))}
             </p>
@@ -823,7 +823,7 @@ const CareersPage = ({ onClose }) => {
   const [sent, setSent] = useState(false);
   const err = false;
   const ready = name.trim() && email.includes("@") && link.trim();
-  const APPLY_TO = "mattie@artformalterations.com";
+  const APPLY_TO = "hello@sarta.app";
   const apply = () => {
     if (!ready) return;
     const subject = `Application — ${JOB.title} — ${name.trim()}`;
@@ -951,7 +951,7 @@ const CareersPage = ({ onClose }) => {
           {sent ? (
             <div style={{ fontFamily: F.mono, fontSize: 13.5, lineHeight: 1.8, letterSpacing: "0.04em", color: C.glacier }}>
               Your email app should open with your application ready to send.<br />
-              Didn’t open? Email <a href="mailto:mattie@artformalterations.com?subject=Application%20%E2%80%94%20Social%20Media%20%26%20Editorial%20Creative" style={{ color: "#F8F3E7", textDecoration: "underline", textUnderlineOffset: 3 }}>mattie@artformalterations.com</a>
+              Didn’t open? Email <a href="mailto:hello@sarta.app?subject=Application%20%E2%80%94%20Social%20Media%20%26%20Editorial%20Creative" style={{ color: "#F8F3E7", textDecoration: "underline", textUnderlineOffset: 3 }}>hello@sarta.app</a>
             </div>
           ) : (
             <div style={{ display: "grid", gap: 10, textAlign: "left" }}>
@@ -975,11 +975,11 @@ const CareersPage = ({ onClose }) => {
           )}
           {err && !sent && (
             <div style={{ marginTop: 16, fontFamily: F.mono, fontSize: 13, color: C.glacier }}>
-              That didn’t go through — please try again, or email <a href="mailto:mattie@artformalterations.com?subject=Social%20Media%20%26%20Editorial%20Creative" style={{ color: C.glacier, textDecoration: "underline", textUnderlineOffset: 3 }}>mattie@artformalterations.com</a>.
+              That didn’t go through — please try again, or email <a href="mailto:hello@sarta.app?subject=Social%20Media%20%26%20Editorial%20Creative" style={{ color: C.glacier, textDecoration: "underline", textUnderlineOffset: 3 }}>hello@sarta.app</a>.
             </div>
           )}
           <div style={{ marginTop: 30, fontFamily: F.mono, fontSize: 12.5, fontWeight: 300, color: "rgba(244,239,230,0.6)" }}>
-            Prefer email? <a href="mailto:mattie@artformalterations.com?subject=Social%20Media%20%26%20Editorial%20Creative" style={{ color: "#F8F3E7", textDecoration: "underline", textUnderlineOffset: 3 }}>mattie@artformalterations.com</a>
+            Prefer email? <a href="mailto:hello@sarta.app?subject=Social%20Media%20%26%20Editorial%20Creative" style={{ color: "#F8F3E7", textDecoration: "underline", textUnderlineOffset: 3 }}>hello@sarta.app</a>
           </div>
         </div>
       </div>
@@ -1440,17 +1440,17 @@ export default function SartaAppV4() {
           )}
           {err && !sent && (
             <div style={{ marginTop: 16, fontFamily: F.sans, fontSize: 13, color: C.glacier }}>
-              Hmm, that didn't go through — please try again, or email <a href="mailto:mattie@artformalterations.com" style={{ color: C.glacier, textDecoration: "underline", textUnderlineOffset: 3 }}>mattie@artformalterations.com</a>.
+              Hmm, that didn't go through — please try again, or email <a href="mailto:hello@sarta.app" style={{ color: C.glacier, textDecoration: "underline", textUnderlineOffset: 3 }}>hello@sarta.app</a>.
             </div>
           )}
           <div style={{ marginTop: 36 }}>
             <div style={{ fontFamily: F.mono, fontSize: 10, letterSpacing: "0.16em", textTransform: "uppercase", color: "rgba(244,239,230,0.55)", marginBottom: 14 }}>
               Or just reach out directly
             </div>
-            <a href="mailto:mattie@artformalterations.com" style={{ display: "inline-flex", alignItems: "center", gap: 10, fontFamily: F.mono, fontSize: 12, letterSpacing: "0.1em", color: "#F8F3E7", textDecoration: "none", border: "1px solid rgba(244,239,230,0.5)", borderRadius: 100, padding: "13px 22px", transition: "all .25s ease" }}
+            <a href="mailto:hello@sarta.app" style={{ display: "inline-flex", alignItems: "center", gap: 10, fontFamily: F.mono, fontSize: 12, letterSpacing: "0.1em", color: "#F8F3E7", textDecoration: "none", border: "1px solid rgba(244,239,230,0.5)", borderRadius: 100, padding: "13px 22px", transition: "all .25s ease" }}
                onMouseEnter={(e) => { e.currentTarget.style.background = "#F8F3E7"; e.currentTarget.style.color = "#5B0F1F"; }}
                onMouseLeave={(e) => { e.currentTarget.style.background = "transparent"; e.currentTarget.style.color = "#F8F3E7"; }}>
-              ✉ mattie@artformalterations.com
+              ✉ hello@sarta.app
             </a>
           </div>
         </div>
